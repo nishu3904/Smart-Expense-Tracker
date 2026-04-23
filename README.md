@@ -1,79 +1,44 @@
-# 💰 Smart Expense Tracker with Insights
+# Smart Expense Tracker
 
-A professional Streamlit-based expense tracking dashboard with automatic insights,
-budget alerts, and actionable spending reduction suggestions.
-
----
+A Python-based web application to track personal expenses, set monthly budgets, and analyze spending habits. Built with Streamlit for the frontend and a local JSON file for data persistence.
 
 ## Features
 
-| Feature | Description |
-|---------|-------------|
-| **CRUD Operations** | Add, view, update, and delete expenses with persistent JSON storage |
-| **Category Pie Chart** | Modern donut chart with professional color palette |
-| **Hero Metrics** | Total spent, remaining budget, highest category, average per transaction |
-| **Budget Alerts** | ⚠️ Warning at 80 % usage, 🚨 Critical alert at 100 % |
-| **Smart Insights** | Auto-detects highest spending category and explains its impact |
-| **Action Plans** | Dynamic, category-specific reduction suggestions |
-| **Month/Year Filter** | Browse expenses across any period |
+- **Expense Logging**: Add, view, and delete daily expenses.
+- **Budget Management**: Set a monthly budget and track utilization. Includes visual warnings when approaching or exceeding the limit.
+- **Data Visualization**: Category breakdown using Matplotlib donut charts.
+- **Monthly Filtering**: Filter expenses and metrics by month and year.
+- **Spending Insights**: Calculates the highest spending category and provides basic recommendations on how to cut costs.
 
----
+## Prerequisites
 
-## Quick Start
-
-### 1. Prerequisites
-
-- Python 3.10 or newer
+- Python 3.10+
 - pip
 
-### 2. Install Dependencies
+## Installation
 
-```bash
-cd smart-expense-tracker
-pip install -r requirements.txt
-```
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/smart-expense-tracker.git
+   cd smart-expense-tracker
+   ```
 
-### 3. Run the App
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
 
+## Running the App
+
+Start the Streamlit server:
 ```bash
 streamlit run app.py
 ```
-
-The dashboard will open at [http://localhost:8501](http://localhost:8501).
-
----
-
-## Project Structure
-
-```
-smart-expense-tracker/
-├── app.py              # Main Streamlit dashboard
-├── data_handler.py     # Modular CRUD + budget operations
-├── expenses.json       # Auto-created persistent data store
-├── requirements.txt    # Python dependencies
-└── README.md           # This file
-```
-
----
-
-## Usage
-
-1. **Set a Budget** — Enter your monthly budget in the sidebar.
-2. **Add Expenses** — Fill in the amount, category, description, and date, then click *Add Expense*.
-3. **View Insights** — The main panel updates in real-time with charts, metrics, and suggestions.
-4. **Delete Expenses** — Select an expense from the sidebar dropdown and click *Delete Selected*.
-
----
+The application will automatically open in your default web browser at `http://localhost:8501`.
 
 ## Tech Stack
 
-- **Python 3.10+**
-- **Streamlit** — interactive dashboard framework
-- **Matplotlib** — data visualization
-- **JSON** — lightweight persistent storage
-
----
-
-## License
-
-MIT — free for personal and commercial use.
+- **Frontend/UI**: Streamlit
+- **Data Handling**: Pandas
+- **Charting**: Matplotlib
+- **Storage**: Local JSON (`expenses.json`)
