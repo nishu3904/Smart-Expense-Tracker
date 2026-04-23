@@ -1,0 +1,18 @@
+# Local data storage
+expenses.json
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# macOS system files
+.DS_Store
+
+# Streamlit specific
+.streamlit/
